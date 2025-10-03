@@ -1,0 +1,13 @@
+                                                Sales Dashboard: Key Insights
+
+       1. Sales Peak at the End of the Year
+             The line chart clearly shows a seasonal trend, with sales consistently rising and peaking in the final quarter (October-December).
+             This suggests that holiday promotions and year-end business spending are major drivers of revenue.
+
+       2. The West is the Top-Performing Region
+             The bar chart demonstrates that the West region is the undisputed leader in sales, significantly outperforming all other areas. 
+             This identifies the West as our most critical market.
+
+       3. Technology Products Drive the Most Revenue
+             The donut chart reveals that the Technology category accounts for the largest portion of our total sales. While other categories contribute,
+             technology is the primary source of our revenue.
